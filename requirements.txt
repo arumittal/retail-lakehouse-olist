@@ -1,0 +1,3 @@
+# Only needed for local runs. Databricks already includes these.
+pyspark==3.5.3
+delta-spark==3.2.1

@@ -1,0 +1,18 @@
+# Raw data: never commit the Olist CSVs
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Spark and local outputs
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
